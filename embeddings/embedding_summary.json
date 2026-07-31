@@ -1,0 +1,8 @@
+{
+  "total_files": 88,
+  "total_chunks": 90,
+  "embedding_dim": 1024,
+  "model_name": "all-MiniLM-L6-v2",
+  "chunk_size": 300,
+  "overlap": 50
+}

@@ -1,0 +1,14 @@
+cat > .gitignore << 'EOF'
+.streamlit/secrets.toml
+RPJMN Tahun 2025-2029.pdf
+extracted_content/
+rag_results/
+rpjmn-chatbot/
+*.ipynb
+images_list.txt
+klasifikasi_halaman.json
+*.ipynb_checkpoints
+__pycache__/
+.DS_Store
+venv/
+EOF
