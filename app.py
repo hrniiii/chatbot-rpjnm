@@ -92,6 +92,7 @@ def generate_answer(query: str, chunks: List[Dict]) -> Dict:
     prompt = f"""Anda adalah asisten yang menjawab pertanyaan berdasarkan dokumen RPJMN 2025-2029.
 
 Gunakan KONTEKS di bawah ini untuk menjawab pertanyaan.
+Jika jawaban tidak ada dalam KONTEKS, katakan "Informasi tidak ditemukan."
 Sebutkan nomor halaman sumber jawaban.
 
 === KONTEKS ===
